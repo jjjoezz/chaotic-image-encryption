@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 测试与工具缓存
+.pytest_cache/
+.cache/
+.coverage
+htmlcov/
+
+# 运行结果：由 run_experiments.py 和 draw_diagrams.py 重新生成
+output/
+enc_*.png
+dec_*.png
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
